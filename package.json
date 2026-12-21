@@ -1,6 +1,6 @@
 {
   "name": "bog_theme_demo",
-  "version": "0.0.1",
+  "version": "0.0.20261221162101",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$bog_theme_demo",
     "$bog_theme",
@@ -240,9 +244,5 @@
     "$mol_svg_group",
     "$mol_svg_title",
     "$mol_plot_bar"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
