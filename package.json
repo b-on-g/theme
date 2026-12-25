@@ -1,6 +1,6 @@
 {
   "name": "bog_theme_demo",
-  "version": "0.0.20261224142851",
+  "version": "0.0.20261225142144",
   "exports": {
     "node": {
       "import": "./node.mjs",
